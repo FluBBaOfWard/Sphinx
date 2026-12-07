@@ -263,7 +263,8 @@ wsvCartTimer:		.byte 0		;@ 0xD6 Cart Timer
 wsvPadding13:		.space 1	;@ 0xD7 ???
 wsvADPCMW:			.byte 0		;@ 0xD8 ADPCM Write
 wsvADPCMR:			.byte 0		;@ 0xD9 ADPCM Read
-wsvPaddingDA:		.skip 38	;@ 0xDA - 0xFF ???
+wsvCartOpenBus:		.byte 0		;@ Used for open bus value
+wsvPaddingDB:		.skip 37	;@ 0xDA - 0xFF ???
 
 ;@----------------------------------------------------------------------------
 sndDmaSource:		.long 0		;@ Sound DMA source address (current)
